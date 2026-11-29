@@ -25,7 +25,7 @@ export function GuildDesc() {
 
       <div className="text-center">
         <p className="mx-auto w-fit rounded-2xl border border-clarity-blue/60 bg-clarity-blue/10 px-4 py-1 text-clarity-blue md:rounded-full">
-          We will starting building up our roster for S3 soon. We like to go into the new season with 30 players, so any exceptional gamers are welcome to apply!
+          Looking for: <strong>Demon Hunter</strong>, <strong>Mage</strong>, <strong>Boomie</strong>, <strong>Ele.</strong> We like to go into the new season with 30 players, so any exceptional gamers are also welcome to apply!
         </p>
       </div>
 
