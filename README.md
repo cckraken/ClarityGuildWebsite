@@ -1,3 +1,5 @@
+**Replaced by a new multi guild, public service. Coming soon**
+
 # Clarity Guild Website
 
 [![CI](https://github.com/cckraken/ClarityGuildWebsite/actions/workflows/Dev.yaml/badge.svg)](https://github.com/cckraken/ClarityGuildWebsite/actions/workflows/Dev.yaml)
